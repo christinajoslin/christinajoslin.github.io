@@ -10,7 +10,7 @@ redirect_from:
 [Download CV (PDF)](/files/christinajoslincv-december2026.pdf){: .btn .btn--primary }
 
 <iframe
-  src="/files/christinajoslincv-august2026.pdf"
+  src="/files/christinajoslincv-december2026.pdf"
   width="100%"
   height="1100px"
   style="border: none;">
