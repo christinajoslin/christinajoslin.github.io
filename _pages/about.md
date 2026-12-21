@@ -9,7 +9,7 @@ redirect_from:
 
 I am a first year Ph.D. student in [Operations Research and Financial Engineering](https://orfe.princeton.edu/) at Princeton University. I earned B.S. degrees in Data Science and Applied Statistics from Purdue University, where I conducted interdisciplinary research with the [Rosen Center for Advanced Computing](https://www.rcac.purdue.edu/), [The Data Mine Corporate Partners Program](https://datamine.purdue.edu/partnerships/corporate/), and the [Sustainable Transportation Systems Research Group](https://engineering.purdue.edu/STSRG).
 
-My research interests lie at the intersection of **high-dimensional statistics, machine learning, and optimization**, with particular interest in using statistical theory to better understand modern learning systems.
+My research interests lie at the intersection of **optimization and machine learning theory**, with an emphasis on data-driven decision-making under uncertainty.
 
 ## News
 
