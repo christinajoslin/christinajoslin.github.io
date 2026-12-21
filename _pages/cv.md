@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-[Download CV (PDF)](/files/christinajoslincv-august2026.pdf){: .btn .btn--primary }
+[Download CV (PDF)](/files/christinajoslincv-december2026.pdf){: .btn .btn--primary }
 
 <iframe
   src="/files/christinajoslincv-august2026.pdf"

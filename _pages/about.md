@@ -11,7 +11,7 @@ I am a first year Ph.D. student in [Operations Research and Financial Engineerin
 
 My research interests lie at the intersection of **optimization and machine learning theory**, with an emphasis on data-driven decision-making. 
 
-A question that motivates my research is: *How can we design algorithms that effectively leverage incomplete information, adapt to changing environments, and operate under constraints?*
+A question that motivates my research is: *How can we design algorithms that learn from limited feedback, adapt to changing environments, and make decisions under resource constraints?*
 
 ## News
 
