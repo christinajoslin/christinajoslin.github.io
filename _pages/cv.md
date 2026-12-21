@@ -15,5 +15,5 @@ redirect_from:
   height="1100px"
   style="border: none;">
   Your browser cannot display the PDF.
-  <a href="/files/christinajoslincv-august2026.pdf">Download the CV here.</a>
+  <a href="/files/christinajoslincv-december2026.pdf">Download the CV here.</a>
 </iframe>
